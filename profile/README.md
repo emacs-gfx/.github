@@ -1,12 +1,8 @@
 <h1 align="center"><img src="https://raw.githubusercontent.com/emacs-gfx/emacs-gfx/main/design/egfx-logo.svg" alt="EGFX — Emacs Native Graphics Engine" width="420"></h1>
 
 <p align="center">
-  <a href="https://github.com/emacs-gfx/emacs-gfx"><img src="https://img.shields.io/badge/monorepo-emacs--gfx-2ea44f" alt="Monorepo"></a>
-  <a href="https://github.com/emacs-gfx/egfx"><img src="https://img.shields.io/badge/engine-egfx-0284c7" alt="Core Engine"></a>
-  <a href="https://github.com/emacs-gfx/egfx-browser"><img src="https://img.shields.io/badge/browser-egfx--browser-0284c7" alt="Native Browser"></a>
   <a href="https://emacs-gfx.github.io"><img src="https://img.shields.io/badge/docs-emacs--gfx.github.io-0284c7" alt="Documentation"></a>
   <img src="https://img.shields.io/badge/Emacs-29.1%2B-0284c7" alt="Emacs 29.1+">
-  <img src="https://img.shields.io/badge/GPU-Metal%20%7C%20D3D11%20%7C%20Vulkan-0ea5e9" alt="Metal D3D11 Vulkan">
   <a href="https://t.me/vhkdzszh"><img src="https://img.shields.io/badge/Telegram-@vhkdzszh-26A5E4?logo=telegram&logoColor=white" alt="Telegram channel"></a>
   <a href="https://t.me/+4X48uOJC0KBkOWY1"><img src="https://img.shields.io/badge/Group-Telegram-26A5E4?logo=telegram&logoColor=white" alt="Telegram group"></a>
 </p>
