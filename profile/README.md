@@ -19,6 +19,7 @@
 - **Native Applications**:
   - **[emacs-gfx/egaf-mesh](https://github.com/emacs-gfx/egaf-mesh)** — dockable multi-host workspace sidebar & workbench for persistent terminals, `/mesh:` Dired, and remote Web services.
   - **[emacs-gfx/egaf-monitor](https://github.com/emacs-gfx/egaf-monitor)** — cross-host native GPU Activity Monitor & sidebar for OS processes, memory, disks, network, and Emacs internals.
+  - **[emacs-gfx/egaf-market](https://github.com/emacs-gfx/egaf-market)** — multi-market CN/HK/US & Options F5/F9 research, charting, screening, macro rates, and real-holdings workstation (`M-x egaf-market` & `M-x egaf-market-sidebar`).
   - **[emacs-gfx/egaf-ncm](https://github.com/emacs-gfx/egaf-ncm)** — NetEase Cloud Music 3.x native GPU desktop client, mini-player sidebar, headless Elisp API, and synced lyrics powered by `egaf` and `mpv`.
   - **[emacs-gfx/egaf-xyz](https://github.com/emacs-gfx/egaf-xyz)** — Xiaoyuzhou FM (`小宇宙`) native GPU desktop podcast client, mini-player sidebar, QR login, 52px clap waveform, Shownotes & Whisper transcripts powered by `egaf` and `mpv`.
   - **[emacs-gfx/egfx-browser](https://github.com/emacs-gfx/egfx-browser)** — native OS WebView browser (`WKWebView` / `WebView2` / `WebKitGTK`) embedded directly inside Emacs windows with compact single-row tabs, Link Hints, Reader mode, Edit with Emacs, SQLite history, and adblock.
@@ -34,6 +35,7 @@
 ;; M-x package-refresh-contents RET
 ;; M-x package-install RET egaf-mesh RET      ;; multi-host workspace (+ egfx, egaf, egfx-mesh)
 ;; M-x package-install RET egaf-monitor RET   ;; native GPU Activity Monitor
+;; M-x package-install RET egaf-market RET    ;; multi-market CN/HK/US & Options workstation
 ;; M-x package-install RET egaf-ncm RET       ;; NetEase Cloud Music GPU client
 ;; M-x package-install RET egaf-xyz RET       ;; Xiaoyuzhou FM podcast GPU client
 ;; M-x package-install RET egfx-browser RET   ;; native OS WebView browser
