@@ -20,6 +20,7 @@
   - **[emacs-gfx/egaf-mesh](https://github.com/emacs-gfx/egaf-mesh)** — dockable multi-host workspace sidebar & workbench for persistent terminals, `/mesh:` Dired, and remote Web services.
   - **[emacs-gfx/egaf-monitor](https://github.com/emacs-gfx/egaf-monitor)** — cross-host native GPU Activity Monitor & sidebar for OS processes, memory, disks, network, and Emacs internals.
   - **[emacs-gfx/egaf-ncm](https://github.com/emacs-gfx/egaf-ncm)** — NetEase Cloud Music 3.x native GPU desktop client, mini-player sidebar, headless Elisp API, and synced lyrics powered by `egaf` and `mpv`.
+  - **[emacs-gfx/egaf-xyz](https://github.com/emacs-gfx/egaf-xyz)** — Xiaoyuzhou FM (`小宇宙`) native GPU desktop podcast client, mini-player sidebar, QR login, 52px clap waveform, Shownotes & Whisper transcripts powered by `egaf` and `mpv`.
   - **[emacs-gfx/egfx-browser](https://github.com/emacs-gfx/egfx-browser)** — native OS WebView browser (`WKWebView` / `WebView2` / `WebKitGTK`) embedded directly inside Emacs windows with compact single-row tabs, Link Hints, Reader mode, Edit with Emacs, SQLite history, and adblock.
 - **Game Ecosystem (`egfx-games`)**: **[emacs-gfx/egfx-games](https://github.com/emacs-gfx/egfx-games)** — complete layered 60 FPS game suite (`egfx-game`, `egfx-retro` Libretro host, `egfx-doom` 3D FPS, `egfx-tyrian` OpenTyrian, `egfx-bevy` Rust ECS 3D host, and **EGFX ARCADE** cover-wall launcher).
 - **Sibling Ecosystem**: **[Emacs TAF (ETAF)](https://github.com/emacs-taf)** builds declarative text applications and CSS layouts in Emacs buffers; **EGFX** supplies the independent GPU and native OS surface foundation that ETAF and standalone Emacs packages consume.
@@ -34,6 +35,7 @@
 ;; M-x package-install RET egaf-mesh RET      ;; multi-host workspace (+ egfx, egaf, egfx-mesh)
 ;; M-x package-install RET egaf-monitor RET   ;; native GPU Activity Monitor
 ;; M-x package-install RET egaf-ncm RET       ;; NetEase Cloud Music GPU client
+;; M-x package-install RET egaf-xyz RET       ;; Xiaoyuzhou FM podcast GPU client
 ;; M-x package-install RET egfx-browser RET   ;; native OS WebView browser
 ;; M-x package-install RET egfx-arcade RET    ;; full 60 FPS game suite
 ;; M-x egfx-install-all-native RET            ;; download all SHA-256 verified prebuilt binaries
