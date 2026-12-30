@@ -21,7 +21,7 @@
   - **[emacs-gfx/egaf-monitor](https://github.com/emacs-gfx/egaf-monitor)** — cross-host native GPU Activity Monitor & sidebar for OS processes, memory, disks, network, and Emacs internals.
   - **[emacs-gfx/egaf-market](https://github.com/emacs-gfx/egaf-market)** — multi-market CN/HK/US & Options F5/F9 research, charting, screening, macro rates, and real-holdings workstation (`M-x egaf-market` & `M-x egaf-market-sidebar`).
   - **[emacs-gfx/egaf-ncm](https://github.com/emacs-gfx/egaf-ncm)** — NetEase Cloud Music 3.x native GPU desktop client, mini-player sidebar, headless Elisp API, and synced lyrics powered by `egaf` and `mpv`.
-  - **[emacs-gfx/egaf-xyz](https://github.com/emacs-gfx/egaf-xyz)** — Xiaoyuzhou FM (`小宇宙`) native GPU desktop podcast client, mini-player sidebar, QR login, 52px clap waveform, Shownotes & Whisper transcripts powered by `egaf` and `mpv`.
+  - **[emacs-gfx/egaf-podcast](https://github.com/emacs-gfx/egaf-podcast)** — account-free open-protocol native GPU desktop podcast client & mini-player sidebar (`M-x egaf-podcast` & `M-x egaf-podcast-sidebar`): RSS / Podcasting 2.0 / OPML 2.0, bilingual `中文 / Global` discovery, public Apple Podcasts & Xiaoyuzhou share-link resolution, SQLite WAL library & listening stats, symmetric soundwave scrubber, `mpv` Trim Silence & Voice Boost DSP, Shownotes & transcripts, and Org clip capture.
   - **[emacs-gfx/egfx-browser](https://github.com/emacs-gfx/egfx-browser)** — native OS WebView browser (`WKWebView` / `WebView2` / `WebKitGTK`) embedded directly inside Emacs windows with compact single-row tabs, Link Hints, Reader mode, Edit with Emacs, SQLite history, and adblock.
 - **Game Ecosystem (`egfx-games`)**: **[emacs-gfx/egfx-games](https://github.com/emacs-gfx/egfx-games)** — complete layered 60 FPS game suite (`egfx-game`, `egfx-retro` Libretro host, `egfx-doom` 3D FPS, `egfx-tyrian` OpenTyrian, `egfx-bevy` Rust ECS 3D host, and **EGFX ARCADE** cover-wall launcher).
 - **Sibling Ecosystem**: **[Emacs TAF (ETAF)](https://github.com/emacs-taf)** builds declarative text applications and CSS layouts in Emacs buffers; **EGFX** supplies the independent GPU and native OS surface foundation that ETAF and standalone Emacs packages consume.
@@ -37,7 +37,7 @@
 ;; M-x package-install RET egaf-monitor RET   ;; native GPU Activity Monitor
 ;; M-x package-install RET egaf-market RET    ;; multi-market CN/HK/US & Options workstation
 ;; M-x package-install RET egaf-ncm RET       ;; NetEase Cloud Music GPU client
-;; M-x package-install RET egaf-xyz RET       ;; Xiaoyuzhou FM podcast GPU client
+;; M-x package-install RET egaf-podcast RET   ;; open-protocol GPU podcast client
 ;; M-x package-install RET egfx-browser RET   ;; native OS WebView browser
 ;; M-x package-install RET egfx-arcade RET    ;; full 60 FPS game suite
 ;; M-x egfx-install-all-native RET            ;; download all SHA-256 verified prebuilt binaries
