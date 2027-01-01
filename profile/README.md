@@ -6,6 +6,7 @@
   <img src="https://img.shields.io/badge/Emacs-29.1%2B-0284c7" alt="Emacs 29.1+">
   <a href="https://t.me/vhkdzszh"><img src="https://img.shields.io/badge/Telegram-@vhkdzszh-26A5E4?logo=telegram&logoColor=white" alt="Telegram channel"></a>
   <a href="https://t.me/+4X48uOJC0KBkOWY1"><img src="https://img.shields.io/badge/Group-Telegram-26A5E4?logo=telegram&logoColor=white" alt="Telegram group"></a>
+  <a href="https://emacs-gfx.github.io/sponsor/"><img src="https://img.shields.io/badge/Sponsor-EGFX-0284c7?logo=githubsponsors&logoColor=white" alt="Sponsor EGFX"></a>
 </p>
 
 **EGFX** (Emacs Native Graphics Engine) brings hardware-accelerated GPU rendering, declarative desktop GUI frameworks, multi-host persistent workspaces, OS child-view containers, native audio, and a zero-link C/Rust provider ABI to stock **GNU Emacs 29.1+** — without patching the Emacs C binary or bundling Chromium.
@@ -44,3 +45,7 @@
 ```
 
 Explore the bilingual reference manual at [emacs-gfx.github.io](https://emacs-gfx.github.io) ([中文](https://emacs-gfx.github.io/zh-cn/)) · Browse [egfx Archive](https://emacs-gfx.github.io/packages/) · Read [CONTRIBUTING.md](https://github.com/emacs-gfx/.github/blob/main/CONTRIBUTING.md) · Licensed under [GPL-3.0-or-later](https://github.com/emacs-gfx/emacs-gfx/blob/main/LICENSE).
+
+<p align="center">
+  <a href="https://emacs-gfx.github.io/sponsors/"><img src="https://cn.etaf.top/api/egfx-sponsor/sponsors.svg" alt="Emacs GFX Sponsors" width="840"></a>
+</p>
