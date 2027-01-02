@@ -46,6 +46,10 @@
 
 Explore the bilingual reference manual at [emacs-gfx.github.io](https://emacs-gfx.github.io) ([中文](https://emacs-gfx.github.io/zh-cn/)) · Browse [egfx Archive](https://emacs-gfx.github.io/packages/) · Read [CONTRIBUTING.md](https://github.com/emacs-gfx/.github/blob/main/CONTRIBUTING.md) · Licensed under [GPL-3.0-or-later](https://github.com/emacs-gfx/emacs-gfx/blob/main/LICENSE).
 
-<p align="center">
-  <a href="https://emacs-gfx.github.io/sponsors/"><img src="https://cn.etaf.top/api/egfx-sponsor/sponsors.svg" alt="Emacs GFX Sponsors" width="840"></a>
+### Sponsors
+
+Thanks to the developers, projects, and brands supporting **EGFX** · [Become a sponsor →](https://emacs-gfx.github.io/sponsor/) · [Full sponsors list →](https://emacs-gfx.github.io/sponsors/)
+
+<p align="left">
+  <a href="https://emacs-gfx.github.io/sponsors/"><img src="https://cn.etaf.top/api/egfx-sponsor/sponsors.svg?v=2" alt="EGFX Sponsors" width="840"></a>
 </p>
